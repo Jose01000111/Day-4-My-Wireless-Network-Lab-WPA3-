@@ -10,10 +10,13 @@
 ## 📝 My Lab Objective
 I wanted to set up a wireless network, get my laptops talking, and see how packets flow. This lab helped me understand wireless communication and how DHCP works in practice.  
 
+## ⚠️ Lab Note
+Due to technical difficulties, this lab wasn't fully up to standard.  
+However, I’ll consider achieving **basic wireless network connectivity** a win.  
+
 ---
 
-## 🔹 What I Did
-1. **Router Setup**  
+## 1. **Router Setup**  
 ### I configured the SSID and set up wireless security.
 
 <img width="875" height="594" alt="i73M9Xf" src="https://github.com/user-attachments/assets/7f8bbc85-3e6d-408c-9a4f-a60acf3398bd" />
@@ -26,7 +29,7 @@ I wanted to set up a wireless network, get my laptops talking, and see how packe
 
 <img width="663" height="189" alt="23sJdUE" src="https://github.com/user-attachments/assets/65c537f3-6434-4991-b7e4-12d1cb16d35b" />
 
-2. **Laptop Setup**  
+## 2. **Laptop Setup**  
 ### I installed wireless adapters in each laptop.  
 
 <img width="730" height="135" alt="PlHD6rK" src="https://github.com/user-attachments/assets/91606413-dd6e-4159-b87e-f1ab1588ff7a" />
@@ -42,7 +45,6 @@ I wanted to set up a wireless network, get my laptops talking, and see how packe
 - 🖧 Devices need the correct SSID and security settings to communicate.  
 - 🔑 WPA2/WPA3 protects wireless data.  
 - 📶 Laptops need wireless adapters to join Wi-Fi.  
-- 🛰 Simulation Mode shows me packet flow without using a command line.  
 - ⚡ DHCP makes assigning IP addresses automatic and simple.  
 
 ---
